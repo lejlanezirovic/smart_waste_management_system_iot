@@ -1,0 +1,10 @@
+<div *ngFor="let n of notifications" class="notification-card" [class.resolved]="n.decision">
+    <p>{{n.message}}</p>
+   
+    <p>Poslati kamion?</p>
+    <div class="actions">
+           <button (click)="decision(n.id, 'YES' )" [disabled]="n.decision" class="btnn">DA</button>
+           <button (click)="decision(n.id, 'NO')"  [disabled]="n.decision" class="btnn">NE</button> 
+    </div>
+
+</div>

@@ -1,0 +1,28 @@
+.navbar{
+    height: 80px;
+    background: #2e9a13;//#4e71a9
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+}
+.logo{
+    font-weight: bold;
+}
+.nav-links{
+    display: flex;
+    text-align: center;
+    margin-left: 250px;
+}
+.cmp{
+    cursor: pointer;
+    margin-left: 15px;
+    padding: 8px 20px;
+    border-radius: 6px;
+}
+.nav-links li:hover{
+    background: #183f7d;
+}
+.active {
+  background: #3fc346;
+}

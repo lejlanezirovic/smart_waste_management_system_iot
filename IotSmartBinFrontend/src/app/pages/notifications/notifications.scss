@@ -1,0 +1,18 @@
+.notification-card{
+    background-color: rgb(255, 55, 0);
+    padding: 15px;
+    margin-bottom: 15px;
+    border-left: 6px solid #2e9a13;
+    border-radius: 10px;
+    color: white;
+    padding-left: 20px;
+}
+.resolved{
+    opacity: 0.6;
+}
+.actions{
+    gap:20px;
+}
+.btnn{
+    margin-left: 10px;
+}

@@ -1,0 +1,12 @@
+# Arduino secrets
+smart_waste_management_system/config.h
+
+# Angular
+IotSmartBinFrontend/node_modules/
+IotSmartBinFrontend/dist/
+IotSmartBinFrontend/.angular/cache/
+IotSmartBinFrontend/src/environments/environment.ts
+
+# System
+.DS_Store
+Thumbs.db

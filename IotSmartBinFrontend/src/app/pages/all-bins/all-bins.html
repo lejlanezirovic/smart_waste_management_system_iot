@@ -1,0 +1,29 @@
+<div class="bins-page">
+ <h2>Lista ugradjenih kanti-Prioritetnost</h2>
+
+    <table>
+        <thead>
+            <tr class="t-row">
+                <th>ID</th>
+                <th>Popunjenost%</th>
+                <th>Status</th>
+                <th>Prioritet</th>
+                <th>Lokacija</th>
+                <th>Zadnje mjerenje</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr *ngFor="let bin of bins" class="t-row">
+                <td>{{bin.id}}</td>
+                <td [ngStyle]="{'background-color':bin.fillPercent>=80 ?'red' :
+                        bin.fillPercent>=45 && bin.fillPercent<80 ?'yellow':
+                        'green'}">{{bin.fillPercent}}</td>
+                <td>{{bin.status}}</td>
+                <td>{{bin.priority}}</td>
+                <td>{{bin.location.place}}</td>
+                <td>{{bin.lastMeasured}}</td>
+            </tr>
+        </tbody>
+    </table>
+</div>

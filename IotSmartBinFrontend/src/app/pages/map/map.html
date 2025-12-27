@@ -1,0 +1,8 @@
+<div *ngIf="activeNotification" class="popup">
+    <h3>Upozorenje!!</h3>
+    <p>{{activeNotification?.message}}</p>
+    <button (click)="close()">Zatvori</button>
+</div>
+
+<div id="map">
+</div>
